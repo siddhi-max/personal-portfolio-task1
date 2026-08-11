@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Siddhi Patil | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="container nav">
+      <a class="logo" href="#home">SP</a>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">FULL-STACK DEVELOPER</p>
+        <h1>Hi, I'm <span>Siddhi Patil</span>.</h1>
+        <p class="lead">I build clean, responsive and practical web applications using modern frontend and backend technologies.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>I am a developer interested in creating user-friendly websites and full-stack applications. This portfolio demonstrates frontend, backend and database integration in one live-ready project.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section alt">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills">
+          <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+          <span>Node.js</span><span>Express.js</span><span>MySQL</span>
+          <span>REST API</span><span>Git</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+        <p class="muted">These projects are loaded from the MySQL database through the Express API.</p>
+        <div id="project-list" class="project-grid">
+          <p>Loading projects...</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt">
+      <div class="container contact-wrap">
+        <div>
+          <h2>Let's Connect</h2>
+          <p>Have a project or opportunity? Send a message.</p>
+        </div>
+        <form id="contact-form" class="contact-form">
+          <input id="name" name="name" placeholder="Your name" required>
+          <input id="email" name="email" type="email" placeholder="Your email" required>
+          <textarea id="message" name="message" rows="5" placeholder="Your message" required></textarea>
+          <button class="btn primary" type="submit">Send Message</button>
+          <p id="form-status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Siddhi Patil. Built with HTML, CSS, JavaScript, Node.js, Express and MySQL.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
